@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B1224" />
+  <script>try{const t=localStorage.getItem('assembly-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+  <title>أسئلة المد | مسار Assembly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/midterm.css" />
+</head>
+<body class="midterm-body">
+  <header class="topbar">
+    <a class="brand" href="index.html#home" aria-label="مسار Assembly، الرئيسية">
+      <img src="assets/images/logo.png" alt="Assembly" class="site-logo" />
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a class="nav-link" href="index.html#home">الرئيسية</a>
+      <a class="nav-link" href="index.html#learning">مسار التعلّم</a>
+      <a class="nav-link active" href="midterm.html" aria-current="page">المد</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="تبديل الوضع اللوني" title="تبديل الوضع اللوني"><span data-theme-icon aria-hidden="true">☀️</span></button>
+  </header>
+
+  <main class="midterm-page">
+    <section class="midterm-hero">
+      <a class="midterm-back" href="index.html#learning">← العودة للمسار التعليمي</a>
+      <span class="midterm-kicker">مراجعة المحاضرات</span>
+      <h1>أسئلة المد</h1>
+      <p>حلّ السؤال بنفسك أولًا، ثم اكشف الحل للمقارنة. الأسئلة مرتبة من الأسهل إلى الأكثر تحديًا.</p>
+      <p class="midterm-method-note"><strong>ملاحظة:</strong> الحلول المعروضة نماذج، وقد توجد طرق أخرى صحيحة ما دامت تلتزم بمتطلبات السؤال ومواضيع المحاضرات.</p>
+      <div class="midterm-counts" aria-label="عدد الأسئلة">
+        <span><b data-count-implementation>0</b> أسئلة تنفيذية</span>
+        <span><b data-count-correction>0</b> أسئلة تصحيح</span>
+      </div>
+    </section>
+
+    <div class="midterm-tabs" role="tablist" aria-label="نوع الأسئلة">
+      <button type="button" role="tab" aria-selected="true" class="midterm-tab active" id="tab-implementation" aria-controls="panel-implementation" data-midterm-tab="implementation">أسئلة تنفيذية</button>
+      <button type="button" role="tab" aria-selected="false" class="midterm-tab" id="tab-correction" aria-controls="panel-correction" data-midterm-tab="correction">تصحيح الأخطاء</button>
+    </div>
+
+    <section class="midterm-section" id="panel-implementation" role="tabpanel" aria-labelledby="tab-implementation" data-midterm-panel="implementation">
+      <div class="midterm-section-heading"><div><span>القسم الأول</span><h2>الأسئلة التنفيذية</h2></div><p>اكتب برنامجًا يحقق المطلوب، ثم اكشف الحل للمراجعة.</p></div>
+      <div class="midterm-question-list" data-question-list="implementation"></div>
+    </section>
+
+    <section class="midterm-section" id="panel-correction" role="tabpanel" aria-labelledby="tab-correction" data-midterm-panel="correction" hidden>
+      <div class="midterm-section-heading"><div><span>القسم الثاني</span><h2>تصحيح الأخطاء</h2></div><p>راجع الكود بنفسك، ثم اكشف النسخة المصححة.</p></div>
+      <div class="midterm-question-list" data-question-list="correction"></div>
+    </section>
+  </main>
+
+  <footer class="midterm-footer"><a href="index.html#home">مسار Assembly</a><span>مراجعة تعليمية لمواضيع المحاضرات.</span></footer>
+  <script src="assets/js/data/midterm-questions.js"></script>
+  <script src="assets/js/midterm.js"></script>
+</body>
+</html>
